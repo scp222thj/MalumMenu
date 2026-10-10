@@ -1,7 +1,8 @@
 using UnityEngine;
 using Il2CppSystem.Collections.Generic;
 
-namespace MalumMenu;
+namespace MalumMenu.Utilities;
+
 public static class PlayerPickMenu
 {
     public static ShapeshifterMinigame playerpickMenu;
