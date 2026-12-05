@@ -11,8 +11,8 @@
     <img hspace="6" src="https://img.shields.io/badge/Support%20scp222thj-Ko--fi-ff5f5f?style=flat&logo=ko-fi" alt="Ko-fi">
   </a>
 
-  <a href="https://github.com/astra1dev#%EF%B8%8F-support-me">
-    <img hspace="6" src="https://img.shields.io/badge/Support%20astra1dev-Monero-FF6600?style=flat&logo=monero" alt="Monero">
+  <a href="https://github.com/AstralKitsune#%EF%B8%8F-support-me">
+    <img hspace="6" src="https://img.shields.io/badge/Support%20AstralKitsune-Monero-FF6600?style=flat&logo=monero" alt="Monero">
   </a>
 
   <a href="https://github.com/scp222thj/MalumMenu/releases">
