@@ -5,23 +5,25 @@ namespace MalumMenu;
 // Lazy-loaded Texture2D asset
 public class TextureAsset(string path, HideFlags hideFlags = HideFlags.HideAndDontSave)
 {
-    private Texture2D LoadedAsset { get; set; }
+    private Texture2D LoadedTexture { get; set; }
 
-    private Texture2D LoadAsset()
+    private Texture2D LoadTexture()
     {
-        if (LoadedAsset != null)
+        if (LoadedTexture != null)
         {
-            return LoadedAsset;
+            return LoadedTexture;
         }
 
-        LoadedAsset = Utils.LoadTextureFromResources(path);
-        LoadedAsset.hideFlags = hideFlags;
-        return LoadedAsset;
+        LoadedTexture = Utils.LoadTextureFromResources(path);
+        LoadedTexture.hideFlags = hideFlags;
+
+        return LoadedTexture;
     }
 
+    // Allows for implicit conversion to Texture2D by returning loaded texture
     public static implicit operator Texture2D(TextureAsset asset)
     {
-        return asset.LoadAsset();
+        return asset.LoadTexture();
     }
 }
 
