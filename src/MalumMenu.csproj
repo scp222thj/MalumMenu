@@ -6,7 +6,7 @@
 
         <VersionPrefix>3.3.1</VersionPrefix>
         <Description>all play and no cheats makes among us a dull game</Description>
-        <Authors>scp222thj, astra1dev</Authors>
+        <Authors>scp222thj, AstralKitsune</Authors>
     </PropertyGroup>
 
     <ItemGroup>
