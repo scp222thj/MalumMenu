@@ -67,10 +67,6 @@
 ## 🪟 Windows
 
 1. Download the latest **MalumMenu zip pack** from [here](https://github.com/scp222thj/MalumMenu/releases/latest).
-    - **For Steam:** Download `MalumMenu-VERSION.zip`
-    - **For Itch.io:** Download `MalumMenu-VERSION-Itch.zip`
-    - **For Epic Games Store:** Download `MalumMenu-VERSION.zip`
-    - **For Microsoft Store or Xbox App:** Download `MalumMenu-VERSION.zip`
 
 2. Open the zip file you have just downloaded and copy all its contents.
 
@@ -153,12 +149,6 @@ Also, check if your platform is officially supported:
 - ❔ Cracked (rarely works)
 - ❌ iOS App Store & Google Play
 - ❌ PS & Switch & Xbox Console
-
-Now ensure that you have downloaded the correct zip file for your platform:
-- **For Steam:** Download `MalumMenu-VERSION.zip`
-- **For Itch.io:** Download `MalumMenu-VERSION-Itch.zip`
-- **For Epic Games Store:** Download `MalumMenu-VERSION.zip`
-- **For Microsoft Store or Xbox App:** Download `MalumMenu-VERSION.zip`
 
 Make sure you followed the installation guide precisely. This is what your `Among Us` folder should look like after a successful installation:
 
