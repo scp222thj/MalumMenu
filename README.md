@@ -11,8 +11,8 @@
     <img hspace="6" src="https://img.shields.io/badge/Support%20scp222thj-Ko--fi-ff5f5f?style=flat&logo=ko-fi" alt="Ko-fi">
   </a>
 
-  <a href="https://github.com/astra1dev#%EF%B8%8F-support-me">
-    <img hspace="6" src="https://img.shields.io/badge/Support%20astra1dev-Monero-FF6600?style=flat&logo=monero" alt="Monero">
+  <a href="https://github.com/AstralKitsune#%EF%B8%8F-support-me">
+    <img hspace="6" src="https://img.shields.io/badge/Support%20AstralKitsune-Monero-FF6600?style=flat&logo=monero" alt="Monero">
   </a>
 
   <a href="https://github.com/scp222thj/MalumMenu/releases">
@@ -39,6 +39,7 @@
 
 | Mod Version| Among Us - Version | Link |
 |----------|-------------|-----------------|
+| v3.4.0 | 19.1 ( 2026.12.1 ) | [Download](https://github.com/scp222thj/MalumMenu/releases/tag/v3.4.0) |
 | v3.3.1 | 19 ( 2026.9.29 ) | [Download](https://github.com/scp222thj/MalumMenu/releases/tag/v3.3.1) |
 | v3.3.0 | 18 ( 2026.8.18 ) | [Download](https://github.com/scp222thj/MalumMenu/releases/tag/v3.3.0) |
 | v3.2.0 | 17.4 ( 2026.6.5 )<br>17.3 ( 2026.3.31 ) | [Download](https://github.com/scp222thj/MalumMenu/releases/tag/v3.2.0) |
@@ -67,18 +68,18 @@
 ## 🪟 Windows
 
 1. Download the latest **MalumMenu zip pack** from [here](https://github.com/scp222thj/MalumMenu/releases/latest).
-    - **For Steam:** Download `MalumMenu-VERSION.zip`
-    - **For Itch.io:** Download `MalumMenu-VERSION-Itch.zip`
-    - **For Epic Games Store:** Download `MalumMenu-VERSION.zip`
-    - **For Microsoft Store or Xbox App:** Download `MalumMenu-VERSION.zip`
 
 2. Open the zip file you have just downloaded and copy all its contents.
 
 3. Paste these files directly into your Among Us game folder:
     - **Steam:** Right-click Among Us in your Library → Click `Manage` → Click `Browse local files`.
+
     - **Epic Launcher:** Right-click Among Us in your Library → Click `Manage` → Click the folder icon in the `Installation` box.
+
     - **Itch.io:** Open the Itch.io app → Right-click Among Us in your Library → Click `Manage` → Click `Open folder in Explorer`.
+
    - **Microsoft Store:** Open the folder where Windows apps are installed (typically `C:\Program Files\WindowsApps\`) by following the tutorial [here](https://youtu.be/qCeoEIy_vrw) → In File Explorer, use the search bar to search for `Among Us.exe` → Right-click the `Among Us.exe` result → Select `Open file location`.
+
     - **Xbox App:** Right-click Among Us in your Library → Click `Manage` → Open the `FILES` tab → Click `BROWSE...` → Open the `Among Us` folder → Open the `Content` folder.
 
 4. Launch Among Us as you normally would. You should see a console window appear, installing the mod's requirements.
@@ -141,7 +142,7 @@ Click to expand each topic
 
 <summary><h2>❗ I'm having issues installing MalumMenu</h2></summary>
 
-First of all, make sure you are running the most recent version of Among Us (`19` / `2026.9.29`) with the most recent version of MalumMenu (`v3.3.1`).
+First of all, make sure you are running the most recent version of Among Us (`19.1` / `2026.12.1`) with the most recent version of MalumMenu (`v3.4.0`).
 
 Also, check if your platform is officially supported:
 
@@ -153,12 +154,6 @@ Also, check if your platform is officially supported:
 - ❔ Cracked (rarely works)
 - ❌ iOS App Store & Google Play
 - ❌ PS & Switch & Xbox Console
-
-Now ensure that you have downloaded the correct zip file for your platform:
-- **For Steam:** Download `MalumMenu-VERSION.zip`
-- **For Itch.io:** Download `MalumMenu-VERSION-Itch.zip`
-- **For Epic Games Store:** Download `MalumMenu-VERSION.zip`
-- **For Microsoft Store or Xbox App:** Download `MalumMenu-VERSION.zip`
 
 Make sure you followed the installation guide precisely. This is what your `Among Us` folder should look like after a successful installation:
 

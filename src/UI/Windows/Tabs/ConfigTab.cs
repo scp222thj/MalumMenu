@@ -5,6 +5,7 @@ namespace MalumMenu;
 public class ConfigTab : ITab
 {
     public string name => "Config";
+    public Texture2D icon => Assets.TabIcons.Config;
 
     // Track the currently selected profile slot index
     private int selectedProfileIndex = 0;
