@@ -2,7 +2,7 @@ using HarmonyLib;
 
 namespace MalumMenu;
 
-// Found here: https://github.com/astra1dev/AUnlocker/blob/main/src/OptionsPatches.cs
+// Found here: https://github.com/AstralKitsune/AUnlocker/blob/main/src/OptionsPatches.cs
 
 [HarmonyPatch(typeof(NumberOption), nameof(NumberOption.Increase))]
 public static class NumberOption_Increase
