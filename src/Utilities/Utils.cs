@@ -10,7 +10,6 @@ using AmongUs.GameOptions;
 using BepInEx;
 using HarmonyLib;
 using UnityEngine.SceneManagement;
-using Sentry.Internal.Extensions;
 using System.Runtime.CompilerServices;
 using AmongUs.InnerNet.GameDataMessages;
 using Il2CppInterop.Runtime.Injection;
@@ -352,7 +351,7 @@ public static class Utils
     public static System.Collections.Generic.List<PlayerControl> GetPlayersSortedByDistance(PlayerControl source = null)
     {
 
-        if (source.IsNull())
+        if (source == null)
         {
             source = PlayerControl.LocalPlayer;
         }
@@ -500,8 +499,8 @@ public static class Utils
     {
         var nameTag = playerName;
 
-        if (playerInfo.Role.IsNull() || playerInfo.IsNull() || playerInfo.Disconnected ||
-            playerInfo.Object.CurrentOutfit.IsNull()) return nameTag;
+        if (playerInfo == null || playerInfo.Role == null || playerInfo.Disconnected ||
+            playerInfo.Object.CurrentOutfit == null) return nameTag;
 
         var player = AmongUsClient.Instance.GetClientFromPlayerInfo(playerInfo);
         var host = AmongUsClient.Instance.GetHost();

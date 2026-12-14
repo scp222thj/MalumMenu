@@ -1,5 +1,4 @@
 using UnityEngine;
-using Sentry.Internal.Extensions;
 
 namespace MalumMenu;
 public static class MalumESP
@@ -87,7 +86,7 @@ public static class MalumESP
                 // Fetch the NetworkedPlayerInfo of each playerState
                 var data = GameData.Instance.GetPlayerById(playerState.PlayerId);
 
-                if (data.IsNull() || data.Disconnected || data.Outfits[PlayerOutfitType.Default].IsNull()) continue;
+                if (data == null || data.Disconnected || data.Outfits[PlayerOutfitType.Default] == null) continue;
 
                 // Update the player's nametag appropriately
                 playerState.NameText.text = Utils.GetNameTag(data, data.DefaultOutfit.PlayerName);
