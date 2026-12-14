@@ -93,7 +93,6 @@ public static class GUIStylePreset
             {
                 var style = new GUIStyle(GUI.skin.label)
                 {
-                    wordWrap = false,
                     alignment = TextAnchor.MiddleCenter
                 };
 
@@ -109,7 +108,6 @@ public static class GUIStylePreset
                 _flatButtonTex.Apply();
                 style.hover.background = _flatButtonTex;
 
-                style.name = nameof(_flatButton);
                 _flatButton = style;
             }
 
