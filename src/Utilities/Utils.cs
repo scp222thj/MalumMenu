@@ -502,6 +502,7 @@ public static class Utils
         if (playerInfo == null || playerInfo.Role == null || playerInfo.Disconnected ||
             playerInfo.Object.CurrentOutfit == null) return nameTag;
 
+
         var player = AmongUsClient.Instance.GetClientFromPlayerInfo(playerInfo);
         var host = AmongUsClient.Instance.GetHost();
         var level = playerInfo.PlayerLevel + 1;
