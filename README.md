@@ -67,18 +67,18 @@
 ## 🪟 Windows
 
 1. Download the latest **MalumMenu zip pack** from [here](https://github.com/scp222thj/MalumMenu/releases/latest).
-    - **For Steam:** Download `MalumMenu-VERSION.zip`
-    - **For Itch.io:** Download `MalumMenu-VERSION-Itch.zip`
-    - **For Epic Games Store:** Download `MalumMenu-VERSION.zip`
-    - **For Microsoft Store or Xbox App:** Download `MalumMenu-VERSION.zip`
 
 2. Open the zip file you have just downloaded and copy all its contents.
 
 3. Paste these files directly into your Among Us game folder:
     - **Steam:** Right-click Among Us in your Library → Click `Manage` → Click `Browse local files`.
+
     - **Epic Launcher:** Right-click Among Us in your Library → Click `Manage` → Click the folder icon in the `Installation` box.
+
     - **Itch.io:** Open the Itch.io app → Right-click Among Us in your Library → Click `Manage` → Click `Open folder in Explorer`.
+
    - **Microsoft Store:** Open the folder where Windows apps are installed (typically `C:\Program Files\WindowsApps\`) by following the tutorial [here](https://youtu.be/qCeoEIy_vrw) → In File Explorer, use the search bar to search for `Among Us.exe` → Right-click the `Among Us.exe` result → Select `Open file location`.
+
     - **Xbox App:** Right-click Among Us in your Library → Click `Manage` → Open the `FILES` tab → Click `BROWSE...` → Open the `Among Us` folder → Open the `Content` folder.
 
 4. Launch Among Us as you normally would. You should see a console window appear, installing the mod's requirements.
@@ -153,12 +153,6 @@ Also, check if your platform is officially supported:
 - ❔ Cracked (rarely works)
 - ❌ iOS App Store & Google Play
 - ❌ PS & Switch & Xbox Console
-
-Now ensure that you have downloaded the correct zip file for your platform:
-- **For Steam:** Download `MalumMenu-VERSION.zip`
-- **For Itch.io:** Download `MalumMenu-VERSION-Itch.zip`
-- **For Epic Games Store:** Download `MalumMenu-VERSION.zip`
-- **For Microsoft Store or Xbox App:** Download `MalumMenu-VERSION.zip`
 
 Make sure you followed the installation guide precisely. This is what your `Among Us` folder should look like after a successful installation:
 
