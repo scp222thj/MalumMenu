@@ -106,9 +106,13 @@ public static class FreeChatInputField_UpdateCharCount
 [HarmonyPatch(typeof(ChatBubble), nameof(ChatBubble.SetName))]
 public static class ChatBubble_SetName
 {
-    public static void Postfix(ChatBubble __instance)
+    public static void Postfix(ChatBubble __instance, string playerName)
 	{
-        MalumESP.ChatNametags(__instance);
+        // Only affect normal chat messages, not "player has voted. 3 remaining." chat notes
+        if (playerName == __instance.playerInfo.PlayerName)
+        {
+            MalumESP.ChatNametags(__instance);
+        }
     }
 }
 
@@ -178,7 +182,6 @@ public static class PingTracker_Update
         }
 
         __instance.text.text = $"MalumMenu by scp222thj & Astral\n{pingText}";
-
     }
 }
 
