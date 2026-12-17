@@ -61,7 +61,7 @@ public static class PlayerControl_MurderPlayer
     // Prefix patch of PlayerControl.MurderPlayer to log on ConsoleUI when a player tries to kill another player,
     // along with who the killer and target are, and where the kill happened.
     // Also logs when a kill gets saved by a guardian angel.
-    public static void Prefix(PlayerControl __instance, PlayerControl target)
+    public static void Prefix(PlayerControl __instance, PlayerControl target, MurderResultFlags resultFlags)
     {
         if (!CheatToggles.logDeaths || target == null) return;
 
@@ -75,6 +75,11 @@ public static class PlayerControl_MurderPlayer
         {
             ConsoleUI.Log(isDisguised ? $"{realKillerName} (as {displayKillerName}) tried to kill {targetName} in {roomName} (Protected)"
                 : $"{realKillerName} tried to kill {targetName} in {roomName} (Protected)");
+        }
+        else if (resultFlags == MurderResultFlags.FailedError)
+        {
+            ConsoleUI.Log(isDisguised ? $"{realKillerName} (as {displayKillerName}) tried to kill {targetName} in {roomName} (Failed)"
+                : $"{realKillerName} tried to kill {targetName} in {roomName} (Failed)");
         }
         else
         {
