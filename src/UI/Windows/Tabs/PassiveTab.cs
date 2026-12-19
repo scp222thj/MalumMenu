@@ -1,11 +1,15 @@
+using MalumMenu.UI.Elements;
+using MalumMenu.UI.Utilities.Structures;
 using UnityEngine;
 
-namespace MalumMenu;
+using static MalumMenu.Utilities.Assets;
+
+namespace MalumMenu.UI.Windows.Tabs;
 
 public class PassiveTab : ITab
 {
     public string name => "Passive";
-    public Texture2D icon => Assets.TabIcons.Passive;
+    public Texture2D icon => TabIcons.Passive;
 
     public void Draw()
     {

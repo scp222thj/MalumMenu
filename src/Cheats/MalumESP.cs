@@ -1,6 +1,9 @@
+using MalumMenu.UI.Elements;
+using MalumMenu.Utilities;
 using UnityEngine;
 
-namespace MalumMenu;
+namespace MalumMenu.Cheats;
+
 public static class MalumESP
 {
     private static bool _freecamActive;

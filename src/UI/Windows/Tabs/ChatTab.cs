@@ -1,11 +1,16 @@
+using MalumMenu.UI.Elements;
+using MalumMenu.UI.Utilities;
+using MalumMenu.UI.Utilities.Structures;
 using UnityEngine;
 
-namespace MalumMenu;
+using static MalumMenu.Utilities.Assets;
+
+namespace MalumMenu.UI.Windows.Tabs;
 
 public class ChatTab : ITab
 {
     public string name => "Chat";
-    public Texture2D icon => Assets.TabIcons.Chat;
+    public Texture2D icon => TabIcons.Chat;
 
     public void Draw()
     {

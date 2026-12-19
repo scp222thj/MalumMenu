@@ -1,11 +1,16 @@
+using MalumMenu.UI.Elements;
+using MalumMenu.UI.Utilities;
+using MalumMenu.UI.Utilities.Structures;
 using UnityEngine;
 
-namespace MalumMenu;
+using static MalumMenu.Utilities.Assets;
+
+namespace MalumMenu.UI.Windows.Tabs;
 
 public class HostOnlyTab : ITab
 {
     public string name => "Host-Only";
-    public Texture2D icon => Assets.TabIcons.HostOnly;
+    public Texture2D icon => TabIcons.HostOnly;
 
     public void Draw()
     {
