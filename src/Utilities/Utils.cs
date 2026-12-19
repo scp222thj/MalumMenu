@@ -550,7 +550,8 @@ public static class Utils
         {
             if (CheatToggles.seePlayerInfo)
             {
-                if (PlayerControl.LocalPlayer.Data.Role.NameColor == playerInfo.Role.NameColor)
+                if (PlayerControl.LocalPlayer && PlayerControl.LocalPlayer.Data && PlayerControl.LocalPlayer.Data.Role
+                    && PlayerControl.LocalPlayer.Data.Role.NameColor == playerInfo.Role.NameColor)
                 {
                     if (isChat)
                     {
@@ -579,9 +580,11 @@ public static class Utils
             }
             else
             {
-                if (PlayerControl.LocalPlayer.Data.Role.NameColor != playerInfo.Role.NameColor || isMatchInfo) return nameTag;
-
-                nameTag = $"<color=#{ColorUtility.ToHtmlStringRGB(playerInfo.Role.NameColor)}>{nameTag}</color>";
+                if (PlayerControl.LocalPlayer && PlayerControl.LocalPlayer.Data && PlayerControl.LocalPlayer.Data.Role
+                    && PlayerControl.LocalPlayer.Data.Role.NameColor == playerInfo.Role.NameColor && !isMatchInfo)
+                {
+                    nameTag = $"<color=#{ColorUtility.ToHtmlStringRGB(playerInfo.Role.NameColor)}>{nameTag}</color>";
+                }
             }
         }
 

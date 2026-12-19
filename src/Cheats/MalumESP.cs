@@ -79,73 +79,63 @@ public static class MalumESP
 
     public static void MeetingNametags(MeetingHud meetingHud)
     {
-        try
+        foreach (var playerState in meetingHud.playerStates)
         {
-            foreach (var playerState in meetingHud.playerStates)
+            // Fetch the NetworkedPlayerInfo of each playerState
+            var data = GameData.Instance.GetPlayerById(playerState.PlayerId);
+
+            if (data == null || data.Disconnected || data.Outfits[PlayerOutfitType.Default] == null) continue;
+
+            // Update the player's nametag appropriately
+            playerState.NameText.text = Utils.GetNameTag(data, data.DefaultOutfit.PlayerName);
+
+            // Move and resize the nametag to prevent it overlapping with colorblind text
+            if (CheatToggles.seeRoles && CheatToggles.seePlayerInfo)
             {
-                // Fetch the NetworkedPlayerInfo of each playerState
-                var data = GameData.Instance.GetPlayerById(playerState.PlayerId);
-
-                if (data == null || data.Disconnected || data.Outfits[PlayerOutfitType.Default] == null) continue;
-
-                // Update the player's nametag appropriately
-                playerState.NameText.text = Utils.GetNameTag(data, data.DefaultOutfit.PlayerName);
-
-                // Move and resize the nametag to prevent it overlapping with colorblind text
-                if (CheatToggles.seeRoles && CheatToggles.seePlayerInfo)
-                {
-                    playerState.NameText.transform.localPosition = new Vector3(0.33f, 0.08f, 0f);
-                    playerState.NameText.transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
-                }
-                else if (CheatToggles.seeRoles || CheatToggles.seePlayerInfo)
-                {
-                    playerState.NameText.transform.localPosition = new Vector3(0.3384f, 0.1125f, -0.1f);
-                    playerState.NameText.transform.localScale = new Vector3(0.9f, 1f, 1f);
-                }
-                else
-                {
-                    // Reset the position and scale of the nametag to default values (they're kinda weird but whatever)
-                    playerState.NameText.transform.localPosition = new Vector3(0.3384f, 0.0311f, -0.1f);
-                    playerState.NameText.transform.localScale = new Vector3(0.9f, 1f, 1f);
-                }
+                playerState.NameText.transform.localPosition = new Vector3(0.33f, 0.08f, 0f);
+                playerState.NameText.transform.localScale = new Vector3(0.75f, 0.75f, 0.75f);
             }
-        } catch { }
+            else if (CheatToggles.seeRoles || CheatToggles.seePlayerInfo)
+            {
+                playerState.NameText.transform.localPosition = new Vector3(0.3384f, 0.1125f, -0.1f);
+                playerState.NameText.transform.localScale = new Vector3(0.9f, 1f, 1f);
+            }
+            else
+            {
+                // Reset the position and scale of the nametag to default values (they're kinda weird but whatever)
+                playerState.NameText.transform.localPosition = new Vector3(0.3384f, 0.0311f, -0.1f);
+                playerState.NameText.transform.localScale = new Vector3(0.9f, 1f, 1f);
+            }
+        }
     }
 
     public static void PlayerNametags(PlayerPhysics playerPhysics)
     {
-        try
+        playerPhysics.myPlayer.cosmetics.SetName(Utils.GetNameTag(playerPhysics.myPlayer.Data, playerPhysics.myPlayer.CurrentOutfit.PlayerName));
+        // Move the nameText up to prevent it overlapping with colorblind text
+        if (CheatToggles.seeRoles && CheatToggles.seePlayerInfo)
         {
-            playerPhysics.myPlayer.cosmetics.SetName(Utils.GetNameTag(playerPhysics.myPlayer.Data, playerPhysics.myPlayer.CurrentOutfit.PlayerName));
-            // Move the nameText up to prevent it overlapping with colorblind text
-            if (CheatToggles.seeRoles && CheatToggles.seePlayerInfo)
-            {
-                playerPhysics.myPlayer.cosmetics.nameText.transform.localPosition = new Vector3(0f, 0.186f, 0f);
-            }
-            else if (CheatToggles.seeRoles || CheatToggles.seePlayerInfo)
-            {
-                playerPhysics.myPlayer.cosmetics.nameText.transform.localPosition = new Vector3(0f, 0.093f, 0f);
-            }
-            else
-            {
-                playerPhysics.myPlayer.cosmetics.nameText.transform.localPosition = new Vector3(0f, 0f, 0f);
-            }
-        } catch { }
+            playerPhysics.myPlayer.cosmetics.nameText.transform.localPosition = new Vector3(0f, 0.186f, 0f);
+        }
+        else if (CheatToggles.seeRoles || CheatToggles.seePlayerInfo)
+        {
+            playerPhysics.myPlayer.cosmetics.nameText.transform.localPosition = new Vector3(0f, 0.093f, 0f);
+        }
+        else
+        {
+            playerPhysics.myPlayer.cosmetics.nameText.transform.localPosition = new Vector3(0f, 0f, 0f);
+        }
     }
 
     public static void ChatNametags(ChatBubble chatBubble)
     {
-        try
-        {
-            // Update the player's nametag appropriately
-            chatBubble.NameText.text = Utils.GetNameTag(chatBubble.playerInfo, chatBubble.NameText.text, true);
+        // Update the player's nametag appropriately
+        chatBubble.NameText.text = Utils.GetNameTag(chatBubble.playerInfo, chatBubble.NameText.text, true);
 
-            // Adjust the chatBubble's size to the new nametag to prevent issues
-            chatBubble.NameText.ForceMeshUpdate(true, true);
-            chatBubble.Background.size = new Vector2(5.52f, 0.2f + chatBubble.NameText.GetNotDumbRenderedHeight() + chatBubble.TextArea.GetNotDumbRenderedHeight());
-            chatBubble.MaskArea.size = chatBubble.Background.size - new Vector2(0f, 0.03f);
-
-        } catch { }
+        // Adjust the chatBubble's size to the new nametag to prevent issues
+        chatBubble.NameText.ForceMeshUpdate(true, true);
+        chatBubble.Background.size = new Vector2(5.52f, 0.2f + chatBubble.NameText.GetNotDumbRenderedHeight() + chatBubble.TextArea.GetNotDumbRenderedHeight());
+        chatBubble.MaskArea.size = chatBubble.Background.size - new Vector2(0f, 0.03f);
     }
 
     public static void SeeGhostsCheat(PlayerPhysics playerPhysics)
