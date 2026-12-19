@@ -6,12 +6,14 @@ using MalumMenu.UI.Utilities.Structures;
 using MalumMenu.Utilities;
 using UnityEngine;
 
+using static MalumMenu.Utilities.Assets;
+
 namespace MalumMenu.UI.Windows.Tabs;
 
 public class OverloadTab : ITab
 {
     public string name => "Overload";
-    public Texture2D icon => Assets.TabIcons.Overload;
+    public Texture2D icon => TabIcons.Overload;
 
     private GUIStyle _sliderSubtitle;
     private int _maxStrength = 100000;

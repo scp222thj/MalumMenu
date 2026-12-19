@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace MalumMenu;
+namespace MalumMenu.Utilities;
 
 // Lazy-loaded Texture2D asset
 public class TextureAsset(string path, HideFlags hideFlags = HideFlags.HideAndDontSave)
@@ -27,12 +27,12 @@ public class TextureAsset(string path, HideFlags hideFlags = HideFlags.HideAndDo
     }
 }
 
-public abstract class Assets
+public static class Assets
 {
     private const string BasePath = "MalumMenu.Assets";
 
     // Icons used for the tab selector buttons in the main window
-    public abstract class TabIcons
+    public static class TabIcons
     {
         public static readonly Texture2D Movement = new TextureAsset($"{BasePath}.movement.png");
         public static readonly Texture2D ESP = new TextureAsset($"{BasePath}.esp.png");

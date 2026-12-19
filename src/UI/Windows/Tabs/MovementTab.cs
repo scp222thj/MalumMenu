@@ -1,16 +1,18 @@
-using UnityEngine;
 using System;
 using MalumMenu.UI.Elements;
 using MalumMenu.UI.Utilities;
 using MalumMenu.UI.Utilities.Structures;
 using MalumMenu.Utilities;
+using UnityEngine;
+
+using static MalumMenu.Utilities.Assets;
 
 namespace MalumMenu.UI.Windows.Tabs;
 
 public class MovementTab : ITab
 {
     public string name => "Movement";
-    public Texture2D icon => Assets.TabIcons.Movement;
+    public Texture2D icon => TabIcons.Movement;
 
     public void Draw()
     {
